@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auth Cart App</title>
+<link rel="stylesheet" href="exp17.css">
+</head>
+<body>
+
+<!-- AUTH SECTION -->
+<div class="auth-container" id="authSection">
+
+  <div class="form-box">
+    <h2 id="formTitle">Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="email" id="email" placeholder="Email (Register only)">
+    <input type="password" id="password" placeholder="Password">
+    <p class="error" id="errorMsg"></p>
+
+    <button id="submitBtn">Login</button>
+    <p class="switchText">
+      Don't have account? <span id="switchMode">Register</span>
+    </p>
+  </div>
+
+</div>
+
+<!-- APP SECTION -->
+<div class="app-container hidden" id="appSection">
+
+  <header>
+    <h2>🛍 Product Store</h2>
+    <div>
+      <span id="cartCount">🛒 0</span>
+      <button onclick="logout()">Logout</button>
+    </div>
+  </header>
+
+  <!-- FILTER -->
+  <div class="filter">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="electronics">Electronics</option>
+      <option value="fashion">Fashion</option>
+    </select>
+  </div>
+
+  <!-- PRODUCTS -->
+  <div class="products" id="productList"></div>
+
+</div>
+
+<script src="exp17.js"></script>
+</body>
+</html>
